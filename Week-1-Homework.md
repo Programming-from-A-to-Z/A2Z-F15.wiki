@@ -16,4 +16,4 @@
       * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
 
 
-## Add your name and a link to your assignment below
+## Add your name / link to your assignment below
