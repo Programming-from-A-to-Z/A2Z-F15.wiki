@@ -10,6 +10,7 @@
 * [WTFEngine](https://github.com/soulwire/WTFEngine)
 * [programming language design prototyping tool](https://github.com/nasser/pltjs) by Ramsey Nasser
 * [Drawing with text](http://codepen.io/tholman/pen/qCnfB)
+   * [Text GenGen](http://tinysubversions.com/gengen/)
 * [Ariel Malka](http://ariel.chronotext.org/)
 * [Werdmerge](http://werdmerge.com/)
 * [Visualizing Fiction's Structure](https://www.youtube.com/watch?v=f41U936WqPM), Lynn Cherny
