@@ -1,6 +1,7 @@
 # Week 1 Homework
 
-Find a source text and manually perform one of the mashup techniques below (or make up your own.)  Create a webpage with the results using some combination of HTML, CSS, and/or p5.js. Host the page on github pages (or your own server).  There is no need for programming for this assignment, it's just about getting set up in the environment.  However, you may choose to include animated or interactive elements if you like.
+1. Sign up for the [A2Z Google Group](https://groups.google.com/a/nyu.edu/forum/#!forum/a2z-group) 
+2. Find a source text and manually perform one of the mashup techniques below (or make up your own.)  Create a webpage with the results using some combination of HTML, CSS, and/or p5.js. Host the page on github pages (or your own server).  There is no need for programming for this assignment, it's just about getting set up in the environment.  However, you may choose to include animated or interactive elements if you like.
    * "Cut-ups"
       * [Cut-up Method](http://www.writing.upenn.edu/~afilreis/88v/burroughs-cutup.html) from  Leroi Jones, ed., The Moderns: An Anthology of New Writing in America (NY: Corinth Books, 1963).
       * [Cut-up machine](http://www.languageisavirus.com/cutupmachine.html#.VfHCY51Viko)
