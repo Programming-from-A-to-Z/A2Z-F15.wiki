@@ -40,6 +40,7 @@
 * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
 
 ## Visualizations
+* [An Interactive Guide to Ambiguous Grammar](http://www.mcsweeneys.net/articles/an-interactive-guide-to-ambiguous-grammar)
 * [TextArc](http://www.textarc.org/), [poster](http://www.textarc.org/posters/TextArc_PosterNotes.pdf)
 * [Wordcount](http://www.number27.org/wordcount)
 * [Ariel Malka](http://ariel.chronotext.org/)
