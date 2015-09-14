@@ -15,6 +15,7 @@
 * [Nick Montfort](http://nickm.com/)
 * [Darius Kazemi](http://tinysubversions.com/)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
+  * [interview about DAKOTA](http://thestudio.uiowa.edu/tirw/TIRW_Archive/tirweb/feature/younghae/interview.html)
 
 ## Installation / Exhibiton work
 * Office of Creative Research
