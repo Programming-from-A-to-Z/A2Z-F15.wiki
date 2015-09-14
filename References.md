@@ -26,3 +26,4 @@
 * [TED-RNN: generating fictional TED talks](https://github.com/samim23/TED-RNN/)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
 * [TextArc](http://www.textarc.org/), [poster](http://www.textarc.org/posters/TextArc_PosterNotes.pdf)
+* [Context-Free GenGen](http://cfgg.decontextualize.com/)
