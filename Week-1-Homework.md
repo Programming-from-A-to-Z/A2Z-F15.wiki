@@ -14,3 +14,6 @@
    * Jackson Mac Low and the Diastic Technique
       * Excerpt from Virtual Muse: Experiments In Computer Poetry pgs. 95-96
       * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
+
+
+## Add your name and a link to your assignment below
