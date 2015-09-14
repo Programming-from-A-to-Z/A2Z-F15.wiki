@@ -22,4 +22,6 @@
 * [Wordcount](http://www.number27.org/wordcount)
 * [Rita](http://rednoise.org/rita/)
 * [Allison Parrish](http://www.decontextualize.com/)
+   * [ITP thesis: new interfaces for textual expression](http://www.decontextualize.com/projects/nite/)
 * [TED-RNN: generating fictional TED talks](https://github.com/samim23/TED-RNN/)
+* [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
