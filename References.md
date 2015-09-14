@@ -22,3 +22,4 @@
 * [Wordcount](http://www.number27.org/wordcount)
 * [Rita](http://rednoise.org/rita/)
 * [Allison Parrish](http://www.decontextualize.com/)
+* [TED-RNN: generating fictional TED talks](https://github.com/samim23/TED-RNN/)
