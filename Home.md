@@ -1,1 +1,9 @@
 Welcome to the Programming-from-A-to-Z-F15 wiki!
+
+## Homeworks
+
+* [Week 1](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-1-Homework)
+
+## Other pages
+
+* [Project inspiration / references](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/References)
