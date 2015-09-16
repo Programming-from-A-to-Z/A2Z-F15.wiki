@@ -14,6 +14,7 @@
       * [N+7 machine](http://www.spoonbill.org/n+7/)
    * Jackson Mac Low and the Diastic Technique
       * Excerpt from Virtual Muse: Experiments In Computer Poetry pgs. 95-96
+      * [Science, Technology, and Poetry: Some Thoughts on Jackson Mac Low](http://research.amnh.org/users/mordecai/papers/jml_fest.html)
       * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
 
 ## Add your name / link to your assignment below
