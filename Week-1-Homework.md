@@ -17,5 +17,8 @@
       * [Science, Technology, and Poetry: Some Thoughts on Jackson Mac Low](http://research.amnh.org/users/mordecai/papers/jml_fest.html)
       * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
 
+## Questions?
+* add your question here
+
 ## Add your name / link to your assignment below
 * name, link
