@@ -26,6 +26,7 @@
 ## blogs / books / resources
 * [Secretlife of Pronouns](http://secretlifeofpronouns.com/)
 * [Grand Text Auto](http://grandtextauto.org/)
+* NaNoGenMo [2013](https://github.com/dariusk/NaNoGenMo), [2014](https://github.com/dariusk/NaNoGenMo-2014/)
 
 ## Generative text machines
 * [ITP Course Generator](http://static.decontextualize.com/toys/next_semester) by Allison Parrish
@@ -39,6 +40,7 @@
 * [Make an online Erasure](http://erasures.wavepoetry.com/erasures.php?sourceid=23)
 * [N+7 machine](http://www.spoonbill.org/n+7/)
 * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
+* [The Deletionist](http://thedeletionist.com/) by Amaranth Borsuk, Jesper Juul and Nick Montfort
 
 ## Visualizations
 * [An Interactive Guide to Ambiguous Grammar](http://www.mcsweeneys.net/articles/an-interactive-guide-to-ambiguous-grammar)
@@ -59,3 +61,4 @@
 * [Art Assignment Bot](https://twitter.com/artassignbot)
 * [Two headlines](https://twitter.com/twoheadlines)
 * [Every word](https://twitter.com/everyword)
+* [Pentametron](https://twitter.com/pentametron) by Ranjit Bhatnagar
