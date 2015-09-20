@@ -25,3 +25,4 @@
 * Craig (http://craigson.github.io/AtoZhomework/)
 * Laura -- [Analog Mashup: N+7](http://jhclaura.github.io/A-to-Z/text/Week01_AnalogTextMashup/)
 * Jason -- [Erasure](http://jbdunne.github.io/Erasure/)
+* Sehwan -- [Motto of life](http://sehwan-park.github.io/Programming-AtoZ/)
