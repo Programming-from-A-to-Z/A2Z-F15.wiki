@@ -58,6 +58,7 @@
 * [Drawing with text](http://codepen.io/tholman/pen/qCnfB)
 * [Visualizing Fiction's Structure](https://www.youtube.com/watch?v=f41U936WqPM), Lynn Cherny
 * ReConstitution [2008](http://www.sosolimited.com/work/reconstitution-2008/), [2012](http://www.sosolimited.com/work/reconstitution-2012/) by SOSO Limited
+* [Word Tree](https://www.jasondavies.com/wordtree/) by Jason Davies
 
 ## APIs / Data / Code libraries
 * [Wordnik](https://www.wordnik.com/about), [Wordnik API](http://developer.wordnik.com/)
