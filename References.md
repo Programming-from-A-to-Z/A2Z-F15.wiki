@@ -72,6 +72,7 @@
 * [Natural Language Toolkit](http://www.nltk.org/) -- Python library
 * [Pattern](http://www.clips.ua.ac.be/pages/pattern) -- Python library
 * [Corpora](https://github.com/dariusk/corpora) -- Maintained by Darius Kazemi
+* [Project Gutenberg](http://gutenberg.org/) -- free ebooks
 
 ## Bots
 * [Art Assignment Bot](https://twitter.com/artassignbot)
