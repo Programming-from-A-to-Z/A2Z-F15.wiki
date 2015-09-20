@@ -21,4 +21,4 @@
 * add your question here
 
 ## Add your name / link to your assignment below
-* name, link
+* Craig (http://craigson.github.io/AtoZhomework/)
