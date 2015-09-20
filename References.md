@@ -51,6 +51,7 @@
 ## APIs / Data / Code libraries
 * [Wordnik](https://www.wordnik.com/about), [Wordnik API](http://developer.wordnik.com/)
 * [Wordnet](http://wordnet.princeton.edu/)
+* [ConceptNet](http://conceptnet5.media.mit.edu/)
 * [Rita](http://rednoise.org/rita/)
 * [programming language design prototyping tool](https://github.com/nasser/pltjs) by Ramsey Nasser
 
