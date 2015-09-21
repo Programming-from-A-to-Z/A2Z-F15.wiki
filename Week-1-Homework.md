@@ -22,7 +22,7 @@
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
-* Craig (http://craigson.github.io/AtoZhomework/)
+* Craig -- [Switch Bitch](http://craigson.github.io/AtoZhomework/)
 * Laura -- [Analog Mashup: N+7](http://jhclaura.github.io/A-to-Z/text/Week01_AnalogTextMashup/)
 * Jason -- [Erasure](http://jbdunne.github.io/Erasure/)
 * Sehwan -- [Motto of life](http://sehwan-park.github.io/Programming-AtoZ/)
