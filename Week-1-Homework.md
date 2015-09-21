@@ -27,4 +27,6 @@
 * Jason -- [Erasure](http://jbdunne.github.io/Erasure/)
 * Sehwan -- [Motto of life](http://sehwan-park.github.io/Programming-AtoZ/)
 * Tanya - [Catcher in the Rye](http://159.203.65.5:3020/)
-* Sweta - [Lost in Translation - A Town in Blue](http://teletechnophiliac.github.io/ProgAtoZ-LostInTranslation/)
+* Sweta - [Lost in Translation - A Town in Blue](http://teletechnophiliac.github.io/ProgAtoZ-
+LostInTranslation/)
+* Hub - [Travel Itinerary Generator] (http://hubuy.github.io/A2Z-Homework-1)
