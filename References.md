@@ -63,6 +63,7 @@
 * [Word Tree](https://www.jasondavies.com/wordtree/) by Jason Davies
 * [Book-Book](http://www.sarahgp.com/index.html) by Sarah Groff-Palermo
 * [text to emoji](http://meowni.ca/emoji-translate/?ref=producthunt) by Monica Dinosaurescu
+* [SPEECH COMPARISON](http://www.runemadsen.com/work/speech-comparison/) by Rune Madsen
 
 ## APIs / Data / Code libraries
 * [Wordnik](https://www.wordnik.com/about), [Wordnik API](http://developer.wordnik.com/)
@@ -76,6 +77,7 @@
 * [Pattern](http://www.clips.ua.ac.be/pages/pattern) -- Python library
 * [Corpora](https://github.com/dariusk/corpora) -- Maintained by Darius Kazemi
 * [Project Gutenberg](http://gutenberg.org/) -- free ebooks
+* [Article Scraper / text parser](https://www.readability.com/developers/api/parser) -- Takes an URL and cleans up the text.
 
 ## Bots
 * [Art Assignment Bot](https://twitter.com/artassignbot)
