@@ -45,6 +45,7 @@
 * [N+7 machine](http://www.spoonbill.org/n+7/)
 * [Online Diastic generator](http://www.eddeaddad.net/eDiastic/)
 * [The Deletionist](http://thedeletionist.com/) by Amaranth Borsuk, Jesper Juul and Nick Montfort
+* [Buzzfeed Headline Generator](http://www.ravi.io/buzzfeed-title-generator?mode=normal)
 
 ## Generated works
 * [The Policeman's Beard Is Half-Constructed](http://www.ubu.com/historical/racter/index.html) by RACTER
