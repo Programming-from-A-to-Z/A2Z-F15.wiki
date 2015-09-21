@@ -30,6 +30,7 @@
 * [Grand Text Auto](http://grandtextauto.org/)
 * NaNoGenMo [2013](https://github.com/dariusk/NaNoGenMo), [2014](https://github.com/dariusk/NaNoGenMo-2014/)
 * [Heroku Twitter Bot Starter Kit](https://github.com/zwass/heroku-twitterbot-starter)
+* [Markov Chain Twitter Bot How To Guide](http://sts10.github.io/blog/2014/12/23/guide-create-markov-twitter-bot/)
 
 ## Generative text machines
 * [ITP Course Generator](http://static.decontextualize.com/toys/next_semester) by Allison Parrish
