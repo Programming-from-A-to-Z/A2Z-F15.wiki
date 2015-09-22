@@ -1,0 +1,14 @@
+# Week 2 Homework
+* Create a text processing machine as a single page app.  You can use the [model presented here](http://shiffman.github.io/A2Z-F15/week2/08_all_together/), [source code](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week2/08_all_together).  Some ideas are:
+  * Create a programmatic version of the algorithm you invented in class and/or for week 1 homework.
+  * Analyze the statistical properties of a text like in the [Flesch Index example](http://shiffman.github.io/A2Z-F15/week2/09_flesch/).
+  * Riff off of an existing "poetry machine" algorithm like [cut-ups](http://shiffman.github.io/A2Z-F15/week2/10_cut_up_machine), [erasure](http://shiffman.github.io/A2Z-F15/week2/11_erasure), or [diastic](http://shiffman.github.io/A2Z-F15/week2/12_diastic).
+  * Create a mad libs generator.
+  * Create a "word replacer" (all male pronouns with female, all fruits with vegetables, etc.)
+  * Investigate [RitaJS](https://github.com/dhowe/RiTaJS) to see what kinds of metadata you can glean from a string.  Here is [a quick and dirty example](http://shiffman.github.io/A2Z-F15/week2/13_rita_sentence/) that shows you how to get parts of speech tags for words.
+
+## Questions?
+* add your question here
+
+## Add your name / link to your assignment below
+* Name -- [link name](link url), any comments or other links
