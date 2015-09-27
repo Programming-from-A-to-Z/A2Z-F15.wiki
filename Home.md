@@ -3,6 +3,7 @@ Welcome to the Programming-from-A-to-Z-F15 wiki!
 ## Homeworks
 
 * [Week 1](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-1-Homework)
+* [Week 2](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-2-Homework)
 
 ## Other pages
 
