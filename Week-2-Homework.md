@@ -16,3 +16,21 @@
 
 ## Add your name / link to your assignment below
 * Name -- [link name](link url), any comments or other links
+* Abhishek --
+* Caroline  --
+* Craig  --
+* Daria  --
+* Francisco  --
+* Gabe --
+* Hub --
+* Jason --
+* Jia --
+* Marc --
+* Nikolaj --
+* Oryan --
+* Rebecca --
+* Ross --
+* Sehwan --
+* A.V. --
+* Sweta --
+* Tanya --
