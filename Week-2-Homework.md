@@ -31,6 +31,6 @@
 * Rebecca --
 * Ross --
 * Sehwan --
-* A.V. --
+* A.V. -- [Fuck Detector](http://kimsehyun.kr/#PA2Z_W03)
 * Sweta --
 * Tanya --
