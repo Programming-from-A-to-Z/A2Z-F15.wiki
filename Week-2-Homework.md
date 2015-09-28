@@ -24,7 +24,7 @@
 * Gabe --
 * Hub -- Testing (http://hubuy.github.io/A2Z-Homework-2/)
 * Jason -- [Erasure](https://jbdunne.github.io/Erasure/)
-* Jia --
+* Jia -- [name generator](http://ohjia.github.io/a2z/)
 * Marc --
 * Nikolaj --
 * Oryan --
