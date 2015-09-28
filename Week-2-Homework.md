@@ -20,7 +20,7 @@
 * Caroline  -- [Girl Boy Mad Lib](http://localhost:3030/)
 * Craig  --
 * Daria  --
-* Francisco  --
+* Francisco  -- [ideation tool] (https://github.com/fraco/A2Z-Class/tree/master/ideationTool)
 * Gabe --
 * Hub -- Testing (http://hubuy.github.io/A2Z-Homework-2/)
 * Jason -- [Erasure](https://jbdunne.github.io/Erasure/)
