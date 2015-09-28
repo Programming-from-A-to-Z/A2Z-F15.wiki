@@ -27,7 +27,7 @@
 * Jia -- [name generator](http://ohjia.github.io/a2z/)
 * Marc --
 * Nikolaj --
-* Oryan --
+* Oryan -- [Text replacer](http://oryano.github.io/Text_replacer/)
 * Rebecca --
 * Ross --
 * Sehwan --
