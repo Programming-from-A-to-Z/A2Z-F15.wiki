@@ -22,7 +22,7 @@
 * Daria  --
 * Francisco  -- [ideation tool] (https://github.com/fraco/A2Z-Class/tree/master/ideationTool)
 * Gabe --
-* Hub -- Testing (http://hubuy.github.io/A2Z-Homework-2/)
+* Hub -- [Testing] (http://hubuy.github.io/A2Z-Homework-2/)
 * Jason -- [Erasure](https://jbdunne.github.io/Erasure/)
 * Jia -- [name generator](http://ohjia.github.io/a2z/)
 * Marc --
