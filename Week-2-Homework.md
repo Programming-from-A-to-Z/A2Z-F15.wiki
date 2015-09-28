@@ -22,8 +22,8 @@
 * Daria  --
 * Francisco  --
 * Gabe --
-* Hub --
-* Jason --
+* Hub -- Testing (http://hubuy.github.io/A2Z-Homework-2/)
+* Jason -- 
 * Jia --
 * Marc --
 * Nikolaj --
