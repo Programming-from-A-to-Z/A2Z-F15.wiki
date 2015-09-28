@@ -32,5 +32,5 @@
 * Ross --
 * Sehwan --
 * A.V. -- [Fuck Detector](http://kimsehyun.kr/#PA2Z_W03)
-* Sweta --
+* Sweta -- [Classics Mad Libs] (http://teletechnophiliac.github.io/ITPyear2/ProgAtoZ-ClassicsMadlibs/index.html)
 * Tanya --
