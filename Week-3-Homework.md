@@ -1,4 +1,3 @@
-# Week 2 Homework
 1. Create a simple regular expression exercise for yourself. This can be a small assignment, just spend an hour or so playing around with regular expressions and see what questions come up. Here are some ideas:
    * Add a regular expressions to your previous assignment or something else you've made in JavaScript.
    * Experiment with regular expressions in a text editor (like Sublime) and document how it worked for you in a blog post.  No programming needed for this one!
