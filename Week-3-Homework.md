@@ -5,7 +5,7 @@
    * Play the [Regex Golf](https://regex.alf.nu/) game and document your results in a blog post.  No programming needed for this one either!
    * Redo the [Flesch Index Calculator](http://shiffman.github.io/A2Z-F15/week2/09_flesch/) (or any of the other [week 2 examples](http://shiffman.github.io/A2Z-F15/week2/notes.html)) with regular expressions.
    * Taking inspiration from the [Pirate Translator](http://www.apple.com/downloads/dashboard/calculate_convert/piratetranslator.html), re-imagine a text using `replace()`.
-  * Write a regular expression that matches any e-mail address and validate user input.  (Tricky step two: take that regular expression and use `replace()` to turn that e-mail address is made into a `mailto:` link.)
+  * Write a regular expression that matches any e-mail address and validate user input.  (Tricky step two: take that regular expression and use `replace()` to turn that e-mail address is made into a `mailto:` anchor tag.)
   * Create an example that reads an HTML page and removes any markup and leaves only the raw content.
   * Adapt the [regex tester](http://shiffman.github.io/A2Z-F15/week3/04_regex_tester/) to be a `replace()` or `split()` tester.
   * Create a regex that matches only code comments in code.    
