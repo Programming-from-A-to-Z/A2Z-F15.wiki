@@ -15,9 +15,10 @@
 ## Questions?
 * add your question here
 
-## Add your name and link to a data source below:
+## Data sources:
+* Name -- [link name](link url), any comments or other links
 
-## Add your name / link to your regular expression exercise below:
+## Regular expression exercises:
 * Name -- [link name](link url), any comments or other links
 * Abhishek --
 * Caroline  --
