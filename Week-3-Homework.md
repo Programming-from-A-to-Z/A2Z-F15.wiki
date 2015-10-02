@@ -34,6 +34,6 @@
 * Rebecca --
 * Ross --
 * Sehwan --
-* A.V. -- 
+* A.V. -- [check valid email&send it](http://avseoul.github.io/Casestudy_PA2Z_W03/index.html)
 * Sweta --
 * Tanya --
