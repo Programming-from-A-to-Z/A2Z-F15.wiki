@@ -16,7 +16,7 @@
 
 ## Data sources:
 * AV -- [Urban Dictionary Api](http://www.programmableweb.com/api/urbandictionary), [urbandictionary.com](http://www.urbandictionary.com/)
-* Name -- [link name](link url), any comments or other links
+* Rebecca -- [Clarifai](http://www.clarifai.com/api), [Google Image API](https://developers.google.com/image-search/?hl=en), [Instagram] (https://instagram.com/developer/), [Meerkat (for livestreaming)] (http://developers.meerkatapp.co/api/)
 
 ## Regular expression exercises:
 * Name -- [link name](link url), any comments or other links
