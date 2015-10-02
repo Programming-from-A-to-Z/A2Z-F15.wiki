@@ -12,7 +12,7 @@
 2. In preparation for next week, add a link to an API or some data source (even just data that appears in raw form on a web page) that interests you. I'll use this list to prepare examples for next week.
 
 ## Questions?
-* Will we go over web scraping at all (in addition to working with APIs)? If there's not enough time, can you post an example or direct us toward a tutorial? (Rebecca)
+* Will we go over web scraping at all (in addition to working with APIs)? If there's not enough time, can you post an example or direct us toward a tutorial? Thank you! (Rebecca)
 
 ## Data sources:
 * AV -- [Urban Dictionary Api](http://www.programmableweb.com/api/urbandictionary), [urbandictionary.com](http://www.urbandictionary.com/)
