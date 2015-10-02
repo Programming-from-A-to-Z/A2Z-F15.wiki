@@ -15,6 +15,7 @@
 * add your question here
 
 ## Data sources:
+* AV -- [Urban Dictionary Api](http://www.programmableweb.com/api/urbandictionary), [urbandictionary.com](http://www.urbandictionary.com/)
 * Name -- [link name](link url), any comments or other links
 
 ## Regular expression exercises:
