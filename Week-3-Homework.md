@@ -13,6 +13,7 @@
 
 ## Questions?
 * Will we go over web scraping at all (in addition to working with APIs)? If there's not enough time, can you post an example or direct us toward a tutorial? Thank you! (Rebecca)
+* why doesn't this work: [\s-\(\)] but and this does: [\s-]\(\) (Oryan)
 
 ## Data sources:
 * AV -- [Urban Dictionary Api](http://www.programmableweb.com/api/urbandictionary), [urbandictionary.com](http://www.urbandictionary.com/)
