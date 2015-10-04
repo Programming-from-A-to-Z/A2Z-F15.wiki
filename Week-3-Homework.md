@@ -33,7 +33,7 @@
 * Jia --
 * Marc --
 * Nikolaj --
-* Oryan -- 
+* Oryan -- [just practicing a little](http://oryan1.com/regular-expressions/)
 * Rebecca --
 * Ross --
 * Sehwan --
