@@ -17,7 +17,7 @@
 ## Data sources:
 * AV -- [Urban Dictionary Api](http://www.programmableweb.com/api/urbandictionary), [urbandictionary.com](http://www.urbandictionary.com/)
 * Rebecca -- [Clarifai](http://www.clarifai.com/api), [Google Image API](https://developers.google.com/image-search/?hl=en), [Instagram] (https://instagram.com/developer/), [Meerkat (for livestreaming)] (http://developers.meerkatapp.co/api/), [Mechanical Turk] (http://docs.aws.amazon.com/AWSMechTurk/latest/AWSMturkAPI/Welcome.html)
-* Oryan -- [CitiBike](https://www.citibikenyc.com/system-data)
+* Oryan -- [CitiBike](https://www.citibikenyc.com/system-data), [ebay API](https://go.developer.ebay.com/quick-start-guide)
 
 ## Regular expression exercises:
 * Name -- [link name](link url), any comments or other links
