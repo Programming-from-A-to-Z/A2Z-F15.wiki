@@ -20,6 +20,7 @@
 * Rebecca -- [Clarifai](http://www.clarifai.com/api), [Google Image API](https://developers.google.com/image-search/?hl=en), [Instagram] (https://instagram.com/developer/), [Meerkat (for livestreaming)] (http://developers.meerkatapp.co/api/), [Mechanical Turk] (http://docs.aws.amazon.com/AWSMechTurk/latest/AWSMturkAPI/Welcome.html)
 * Oryan -- [CitiBike](https://www.citibikenyc.com/system-data), [ebay API](https://go.developer.ebay.com/quick-start-guide)
 * Sehwan -- [Yahoo Sports API](https://developer.yahoo.com/fantasysports/guide/), [NY Metro API](http://www.programmableweb.com/api/mta), [World Weather API](http://www.worldweatheronline.com/api/)
+* Gabe -- [Television Transcripts Via Bobst](http://guides.nyu.edu/c.php?g=276659&p=1845392)
 
 ## Regular expression exercises:
 * Name -- [link name](link url), any comments or other links
@@ -28,7 +29,7 @@
 * Craig  --
 * Daria  --
 * Francisco  --
-* Gabe --
+* Gabe -- [Regex Golf Is Hard](http://gabeweintraub.com/blog/regex-golf/)
 * Hub -- [Doing exercises from Eloquent JS] (https://github.com/hubuy/A2Z-Homework-3)
 * Jason --
 * Jia --
