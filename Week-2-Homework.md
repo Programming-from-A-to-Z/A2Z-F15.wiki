@@ -28,7 +28,7 @@
 * Marc --
 * Nikolaj --
 * Oryan -- [Text replacer](http://oryano.github.io/Text_replacer/)
-* Rebecca --
+* Rebecca -- [Dictionary poem generator] (http://rlieberman.github.io/programming-a-to-z-week2/)
 * Ross --
 * Sehwan --
 * A.V. -- [Fuck Detector](http://kimsehyun.kr/#PA2Z_W03)
