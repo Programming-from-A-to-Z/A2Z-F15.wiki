@@ -28,7 +28,7 @@
 * Caroline  --
 * Craig  --
 * Daria  --
-* Francisco  --
+* Francisco  -- [ideation tool](https://github.com/fraco/A2Z-Class/tree/master/ideationTool)
 * Gabe -- [Regex Golf Is Hard](http://gabeweintraub.com/blog/regex-golf/)
 * Hub -- [Doing exercises from Eloquent JS] (https://github.com/hubuy/A2Z-Homework-3)
 * Jason --
