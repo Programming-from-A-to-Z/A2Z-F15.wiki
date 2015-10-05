@@ -32,7 +32,7 @@
 * Gabe -- [Regex Golf Is Hard](http://gabeweintraub.com/blog/regex-golf/)
 * Hub -- [Doing exercises from Eloquent JS] (https://github.com/hubuy/A2Z-Homework-3)
 * Jason --
-* Jia --
+* Jia -- [Annoying Singing Websites](http://ohjia.github.io/a2z/)
 * Marc --
 * Nikolaj --
 * Oryan -- [just practicing a little](http://oryan1.com/regular-expressions/)
