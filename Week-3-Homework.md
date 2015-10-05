@@ -37,7 +37,7 @@
 * Nikolaj --
 * Oryan -- [just practicing a little](http://oryan1.com/regular-expressions/)
 * Rebecca --
-* Ross --
+* Ross -- [Vonnegut Word Clouds](http://rossgoodwin.com/vonnegut)
 * Sehwan --
 * A.V. -- [check valid email&send it](http://avseoul.github.io/Casestudy_PA2Z_W03/index.html)
 * Sweta -- [Regex Golfing] (http://www.teletechnophiliac.com/blog/2015/10/golf-of-the-regex-varietyhtml)
