@@ -39,5 +39,5 @@
 * Ross --
 * Sehwan --
 * A.V. -- [check valid email&send it](http://avseoul.github.io/Casestudy_PA2Z_W03/index.html)
-* Sweta --
+* Sweta -- [Regex Golfing] (www.teletechnophiliac.com/blog/2015/10/golf-of-the-regex-varietyhtml)
 * Tanya --
