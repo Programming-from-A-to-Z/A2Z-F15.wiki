@@ -29,7 +29,7 @@
 * Daria  --
 * Francisco  --
 * Gabe --
-* Hub -- 
+* Hub -- [Doing exercises from Eloquent JS] (https://github.com/hubuy/A2Z-Homework-3)
 * Jason --
 * Jia --
 * Marc --
