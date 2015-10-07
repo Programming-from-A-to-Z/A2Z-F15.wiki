@@ -5,6 +5,8 @@ Some sample ideas for projects are:
 * Madlibs generator.
 * A "translation" machine like [pirate translator](http://www.talklikeapirate.com/translator.html) or [Shakespearean translator](http://lingojam.com/EnglishtoShakespearean).
 
+There's no real requirements here other than to make something that interests you, but the central idea here is to work with text input whether from a user, file, or API.  The output can be anything -- more text, visuals, sound, etc.  The entire experience should happen in the browser.  
+
 This project is due Monday, October 19th. That day, we'll do rapid fire presentation (~ 6 minutes each) of these works.
 
 * Abhishek --
