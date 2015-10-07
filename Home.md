@@ -5,6 +5,7 @@ Welcome to the Programming-from-A-to-Z-F15 wiki!
 * [Week 1](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-1-Homework)
 * [Week 2](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-2-Homework)
 * [Week 3](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-3-Homework)
+* [Text Analysis Projects](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Project-1)
 
 ## Other pages
 
