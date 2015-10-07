@@ -2,6 +2,7 @@ The idea here is to synthesize the concepts we've covered so far — DOM manipul
 
 Some sample ideas for projects are:
 * Visualization of a text concordance like [lyrical indicators](http://style.org/lyrics/) or [wordle](http://www.wordle.net/).
+* A text input analyzer (counting pronouns, etc.) like any of the ones from the [secret life of pronouns](http://www.secretlifeofpronouns.com/exercises.php).
 * Madlibs generator.
 * A "translation" machine like [pirate translator](http://www.talklikeapirate.com/translator.html) or [Shakespearean translator](http://lingojam.com/EnglishtoShakespearean).
 
