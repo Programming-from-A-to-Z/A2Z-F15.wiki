@@ -1,3 +1,5 @@
+## Due Monday, Oct 19
+
 The idea here is to synthesize the concepts we've covered so far — DOM manipulation, text parsing with `split()`, `replace()` and regular expressions, working with data files and APIs, and word counting — a create a project that builds off these skills.  To keep things simple I suggest the constraints of making only a "single page app" and working with a smallish dataset that doesn't require server-side programming.
 
 Some sample ideas for projects are:
