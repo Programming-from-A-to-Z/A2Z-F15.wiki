@@ -12,21 +12,22 @@ There's no real requirements here other than to make something that interests yo
 
 This project is due Monday, October 19th. That day, we'll do rapid fire presentation (~ 6 minutes each) of these works.
 
-* Abhishek --
-* Caroline  --
-* Craig  --
-* Daria  --
-* Francisco  -- 
-* Gabe -- 
-* Hub -- 
-* Jason --
+* A.V. --
+* Rebecca --	
+* Abhishek --	
 * Jia --
-* Marc --
-* Nikolaj --
-* Oryan -- 
-* Rebecca --
-* Ross -- 
-* Sehwan --
-* A.V. -- 
-* Sweta --
+* Oryan --	
+* Jason --	
+* Caroline --
+* Sehwan --	
+* Hub --
+* BREAK
+* Gabe --
+* Nikolaj --	
 * Tanya --
+* Francisco --	
+* Sweta --
+* Ross --	
+* Craig --
+* Marc --	
+* Daria --
