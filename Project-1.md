@@ -10,8 +10,7 @@ Some sample ideas for projects are:
 
 There's no real requirements here other than to make something that interests you, but the central idea here is to work with text input whether from a user, file, or API.  The output can be anything -- more text, visuals, sound, etc.  The entire experience should happen in the browser.  
 
-This project is due Monday, October 19th. That day, we'll do rapid fire presentation (~ 6 minutes each) of these works.
-
+This project is due Monday, October 19th. You'll have 5 minutes only (!) to present and then the class will type feedback for 2-3 minutes into [a google form](http://goo.gl/forms/y67jNvNyGE).  If you would like the class to try your project instead of or in addition to presenting that is ok too.  Would love any suggestions for how to make [this form better](http://goo.gl/forms/y67jNvNyGE), let me know.
 * A.V. --
 * Rebecca --	
 * Abhishek --	
@@ -21,7 +20,9 @@ This project is due Monday, October 19th. That day, we'll do rapid fire presenta
 * Caroline --
 * Sehwan --	
 * Hub --
-* BREAK
+
+#### BREAK
+
 * Gabe --
 * Nikolaj --	
 * Tanya --
