@@ -16,7 +16,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 * Abhishek --	
 * Jia -- [Singing Website] (http://ohjia.github.io/a2z/)
 * Oryan --	
-* Jason --	[The End of Archispeak] (https://htmlpreview.github.io/?https://github.com/jbdunne/endofarchispeak/blob/master/index.html)
+* Jason --	[The End of Archispeak] (https://htmlpreview.github.io/?https://github.com/jbdunne/archispeak/blob/master/index.html)
 * Caroline --
 * Sehwan --	
 * Hub --
