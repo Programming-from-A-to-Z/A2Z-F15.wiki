@@ -14,7 +14,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 * A.V. --
 * Rebecca --	
 * Abhishek --	
-* Jia -- [Singing Website] (http://ohjia.github.io/a2z/wk5/)
+* Jia -- [Singing Website] (http://ohjia.github.io/a2z/)
 * Oryan --	
 * Jason --	
 * Caroline --
