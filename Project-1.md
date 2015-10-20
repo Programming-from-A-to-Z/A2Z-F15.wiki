@@ -28,7 +28,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 * Tanya --
 * Francisco --	
 * Sweta --
-* Ross --	
+* Ross -- [text.computer](http://text.computer)
 * Craig -- [Story Mashup] (http://craigson.github.io/AtoZhomework/midterm/index.html)
 * Marc --	
 * Daria --
