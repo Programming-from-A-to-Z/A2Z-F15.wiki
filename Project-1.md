@@ -24,7 +24,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 #### BREAK
 
 * Gabe --
-* Nikolaj --	
+* Nikolaj -- [Pronouns Analyzed] (http://nikolajspetersen.github.io/pronounanalyzer/#)
 * Tanya --
 * Francisco --	
 * Sweta -- [Classics Parts of Speech Visualized] (http://http://teletechnophiliac.github.io/ITPyear2/DataViz-ClassicsPOSViz/)
