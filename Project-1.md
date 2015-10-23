@@ -26,7 +26,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 * Gabe --
 * Nikolaj -- [Pronouns Analyzed] (http://nikolajspetersen.github.io/pronounanalyzer/#)
 * Tanya --
-* Francisco --	
+* Francisco -- [Ideation Tool] (http://bit.ly/1L7RtlW)
 * Sweta -- [Classics Parts of Speech Visualized] (http://http://teletechnophiliac.github.io/ITPyear2/DataViz-ClassicsPOSViz/)
 * Ross -- [text.computer](http://text.computer)
 * Craig -- [Story Mashup] (http://craigson.github.io/AtoZhomework/midterm/index.html)
