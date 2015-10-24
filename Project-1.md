@@ -25,7 +25,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 
 * Gabe --
 * Nikolaj -- [Pronouns Analyzed] (http://nikolajspetersen.github.io/pronounanalyzer/#)
-* Tanya -- [project yourself] (http://159.203.65.5:8082/)
+* Tanya -- [Project Yourself] (http://159.203.65.5:8082/)
 * Francisco -- [Ideation Tool] (http://bit.ly/1L7RtlW)
 * Sweta -- [Classics Parts of Speech Visualized] (http://http://teletechnophiliac.github.io/ITPyear2/DataViz-ClassicsPOSViz/)
 * Ross -- [text.computer](http://text.computer)
