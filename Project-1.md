@@ -15,7 +15,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 * Rebecca --	
 * Abhishek --	
 * Jia -- [Singing Website] (http://ohjia.github.io/a2z/)
-* Oryan --	
+* Oryan -- [post](http://oryan1.com/internet-time-travel/), [Time travel](http://oryano.github.io/Time-travel/)
 * Jason --	[The End of Archispeak] (https://htmlpreview.github.io/?https://github.com/jbdunne/archispeak/blob/master/index.html)
 * Caroline --
 * Sehwan --	
