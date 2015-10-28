@@ -1,0 +1,30 @@
+Use markov chains to generate text.  It's not required to write any new code for this assignment.  Here are some approaches you could take:
+* Use on of the [existing examples](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week7) to generate text.  Play with the "order" or "maximum" length variables.  Copy paste your favorite outputs from the browser and document in a blog post.
+* Use a markov chain on something other than text.  Record your own sequence of daily habits.  Try musical notes.  Could pixels be a markov chain?  What else?
+* Animate the process of the markov chain in action.
+* Visualize the ngram frequencies.
+* If you prefer to continue work on your previous text input project and take it a step further that is also an option.
+
+## Questions?
+* add your question here
+
+## Marko Chain Exercise:
+* Name -- [link name](link url), any comments or other links
+* Abhishek --
+* Caroline  --
+* Craig  --
+* Daria  --
+* Francisco  --
+* Gabe --
+* Hub -- 
+* Jason --
+* Jia --
+* Marc --
+* Nikolaj --
+* Oryan --
+* Rebecca --
+* Ross --
+* Sehwan --
+* A.V. --
+* Sweta --
+* Tanya --
