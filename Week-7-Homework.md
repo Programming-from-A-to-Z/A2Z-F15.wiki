@@ -27,4 +27,4 @@ Use markov chains to generate text.  It's not required to write any new code for
 * Sehwan --
 * A.V. --
 * Sweta --
-* Tanya --
+* Tanya -- [privilege mashup on reddit] (http://159.203.65.5:8087/)
