@@ -8,7 +8,7 @@ Use markov chains to generate text.  It's not required to write any new code for
 ## Questions?
 * add your question here
 
-## Marko Chain Exercise:
+## Markov Chain Exercise:
 * Name -- [link name](link url), any comments or other links
 * Abhishek --
 * Caroline  --
