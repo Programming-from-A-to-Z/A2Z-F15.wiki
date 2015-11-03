@@ -3,8 +3,10 @@
 Pick one for a homework exercise (just one, not all!)
 
 1. Use a Context-Free Grammar to generate text.  It's not required to write any new code for this assignment, you could just play with the examples and document your results in a blog post.  Here are some approaches you could take:
-* Use one of the [existing examples](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week8).  Write your own grammar file.  [There](http://www.cs.utsa.edu/~wagner/CS3723/grammar/examples2.html) [are](http://cs.union.edu/~striegnk/courses/nlp-with-prolog/html/node37.html) [lots](http://marvin.cs.uidaho.edu/Teaching/CS445/grammar.html) of [example grammars](http://matt.might.net/articles/grammars-bnf-ebnf/) you can find online, though you will likely have to reformat them to be the grammar syntax from my example or JSON.
-* Can you render the results of a grammar as music/sound or pixels/shapes?
+* Invent your own grammar and use one of the [existing examples](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week8) to generate text with it.  [There](http://www.cs.utsa.edu/~wagner/CS3723/grammar/examples2.html) [are](http://cs.union.edu/~striegnk/courses/nlp-with-prolog/html/node37.html) [lots](http://marvin.cs.uidaho.edu/Teaching/CS445/grammar.html) of [example grammars](http://matt.might.net/articles/grammars-bnf-ebnf/) you can find online, though you will likely have to reformat them to be the grammar syntax from my example or JSON. 
+* Rework any of the example programs to use something other than text (or, at least, text that represents language) as its basic unit. For example: musical notes, songs in playlists, pixels in an image, shapes in a drawing, etc.
+* Build a grammar that pulls its terminal words from [Wordnik](https://www.wordnik.com/).
+* Build a grammar based on a source text [as demonstrated here](04_cfg_generate_grammar/) — [source code](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week8/04_cfg_generate_grammar).  
 
 2. Try the [closure exercises](http://shiffman.github.io/A2Z-F15/week8/closures.html#exercise-ideas). Document your results in a blog post.
 
