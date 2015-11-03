@@ -1,3 +1,5 @@
+### Due Nov 2
+
 Use markov chains to generate text.  It's not required to write any new code for this assignment.  Here are some approaches you could take:
 * Use one of the [existing examples](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week7) to generate text and pick different inputs.  Play with the "order" or "maximum" length variables.  Try mixing multiple texts. Copy paste your favorite outputs from the browser and document in a blog post.
 * Use a markov chain on something other than text.  Record your own sequence of daily habits.  Try musical notes.  Could pixels be a markov chain?  What else?
