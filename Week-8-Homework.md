@@ -1,3 +1,5 @@
+### Due Nov 9
+
 Pick one for a homework exercise (just one, not all!)
 
 1. Use a Context-Free Grammar to generate text.  It's not required to write any new code for this assignment, you could just play with the examples and document your results in a blog post.  Here are some approaches you could take:
