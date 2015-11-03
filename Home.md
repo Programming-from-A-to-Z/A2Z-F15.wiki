@@ -7,7 +7,7 @@ Welcome to the Programming-from-A-to-Z-F15 wiki!
 * [Week 3](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-3-Homework)
 * [Text "Input" Projects](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Project-1)
 * [Week 7: Markov](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-7-Homework)
-* [Week 8: CFG/Closures](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-8-Homework)
+* [Week 8: CFG](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-8-Homework)
 
 ## Other pages
 
