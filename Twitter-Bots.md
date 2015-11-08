@@ -5,5 +5,6 @@ Compiling a list of bots. . .
 
 ## Image bots
 * [@ominouszoom](https://twitter.com/ominouszoom)
+* [@lowpolybot](https://twitter.com/lowpolybot)
 
 ## ________ bots
