@@ -1,5 +1,3 @@
-# Twitter Bots
-
 ## Uncategorized bots
 * [@everyword](https://twitter.com/everyword)
 
