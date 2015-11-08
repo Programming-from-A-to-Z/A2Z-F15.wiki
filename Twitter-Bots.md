@@ -3,6 +3,7 @@ Compiling a list of bots. . .
 ## Uncategorized bots
 * [@everyword](https://twitter.com/everyword)
 * [@sortingbot](https://twitter.com/sortingbot)
+* [@metaphorminute](https://twitter.com/lowpolybot/metaphorminute)
 
 ## Image bots
 * [@ominouszoom](https://twitter.com/ominouszoom)
