@@ -10,4 +10,7 @@ Compiling a list of bots. . .
 * [@ominouszoom](https://twitter.com/ominouszoom)
 * [@lowpolybot](https://twitter.com/lowpolybot)
 
+## Word bots
+* [@twoheadlines](https://twitter.com/twoheadlines)
+
 ## some category bots
