@@ -13,4 +13,7 @@ Compiling a list of bots. . .
 ## Word bots
 * [@twoheadlines](https://twitter.com/twoheadlines)
 
+## Password-Dump Bots
+* [@dumpmon](https://twitter.com/dumpmon)
+
 ## some category bots
