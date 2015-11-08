@@ -4,6 +4,7 @@ Compiling a list of bots. . .
 * [@everyword](https://twitter.com/everyword)
 * [@sortingbot](https://twitter.com/sortingbot)
 * [@metaphorminute](https://twitter.com/metaphorminute)
+* [@artassignbot](https://twitter.com/artassignbot)
 
 ## Image bots
 * [@ominouszoom](https://twitter.com/ominouszoom)
