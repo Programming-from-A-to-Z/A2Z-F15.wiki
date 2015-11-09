@@ -33,7 +33,7 @@ Pick one for a homework exercise (just one, not all!)
 * Jia --
 * Marc --
 * Nikolaj --
-* Oryan -- 
+* Oryan -- [L-systems+hammms](http://oryano.github.io/L-systems-hmmms/)
 * Rebecca --[Closures WTF](http://rlieberman.github.io/programming-a-to-z-closures/)
 * Ross --
 * Sehwan -- [Build Your Best 11 of EPL(English Premiere League)](http://sehwan-park.github.io/Programming-AtoZ/)
