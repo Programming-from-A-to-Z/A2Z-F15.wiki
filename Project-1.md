@@ -18,7 +18,7 @@ This project is due Monday, October 19th. You'll have 5 minutes only (!) to pres
 * Oryan -- [post](http://oryan1.com/internet-time-travel/), [Time travel](http://oryano.github.io/Time-travel/), [Tinder Text](http://oryan1.com/tinder-for-text/)
 * Jason --	[The End of Archispeak] (https://htmlpreview.github.io/?https://github.com/jbdunne/archispeak/blob/master/index.html)
 * Caroline --
-* Sehwan --	
+* Sehwan -- [Check yours](http://sehwan-park.github.io/Programming-AtoZ/)	
 * Hub --
 
 #### BREAK
