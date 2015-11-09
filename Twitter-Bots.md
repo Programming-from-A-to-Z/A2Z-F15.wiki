@@ -1,6 +1,7 @@
 These categories are loose approximations to mostly just break up the list.  Add your own favorites, move things around!
 
 * [A Twitter list for the bots below and many more](https://twitter.com/shiffman/lists/bots)
+* [Ok, a better more comprehensive twitter bot list](https://twitter.com/ckolderup/lists/the-fall-of-humanity/members)
 * [A better bot wiki, making this wiki unnecessary](https://botwiki.org/tag/twitterbot)
 
 ## Conceptual Landscape
