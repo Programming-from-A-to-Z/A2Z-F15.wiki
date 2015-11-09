@@ -1,9 +1,7 @@
-Compiling a list of bots. . .
+These categories are loose approximations to mostly just break up the list.  Add your own favorites, move things around!
 
-## Uncategorized bots
-* [@everyword](https://twitter.com/everyword)
+## Bots
 * [@sortingbot](https://twitter.com/sortingbot)
-* [@metaphorminute](https://twitter.com/metaphorminute)
 * [@artassignbot](https://twitter.com/artassignbot)
 
 ## Image bots
@@ -11,9 +9,14 @@ Compiling a list of bots. . .
 * [@lowpolybot](https://twitter.com/lowpolybot)
 
 ## Word bots
+* [@everyword](https://twitter.com/everyword)
 * [@twoheadlines](https://twitter.com/twoheadlines)
+* [@metaphorminute](https://twitter.com/metaphorminute)
 
 ## Password-Dump Bots
 * [@dumpmon](https://twitter.com/dumpmon)
 
+## "Political" Bots
+* [@censusamericans](https://twitter.com/censusamericans)
+* [@dronestream](https://twitter.com/dronestream)
 ## some category bots
