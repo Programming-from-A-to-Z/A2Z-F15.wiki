@@ -7,6 +7,11 @@ Pick one for a homework exercise (just one, not all!)
   * Rework any of the example programs to use something other than text (or, at least, text that represents language) as its basic unit. For example: musical notes, songs in playlists, pixels in an image, shapes in a drawing, etc.
   * Build a grammar that pulls its terminal words from [Wordnik](https://www.wordnik.com/).
   * Build a grammar based on a source text [as demonstrated here](04_cfg_generate_grammar/) — [source code](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week8/04_cfg_generate_grammar).  
+  *  Getting results from a context-free-grammar can be tricky. Consider a twitter bot, and the conciseness of 140 characters.  Something short and sweet, highly structured ideas may work well:
+    * A coffee drink order generator.
+    * An apology generator.
+    * An ITP project idea generator.
+    * A knock knock joke generator.
 
 2. Try the [closure exercises](http://shiffman.github.io/A2Z-F15/week8/closures.html#exercise-ideas). Document your results in a blog post.
 
