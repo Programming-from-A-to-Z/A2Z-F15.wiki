@@ -3,6 +3,10 @@ These categories are loose approximations to mostly just break up the list.  Add
 * [A Twitter list for the bots below and many more](https://twitter.com/shiffman/lists/bots)
 * [A better bot wiki, making this wiki unnecessary](https://botwiki.org/tag/twitterbot)
 
+## Conceptual Landscape
+* [Darius Kazemi Eyeo talk](https://vimeo.com/112289364)
+* [Allison Parrish History of Bots Slides](https://s3.amazonaws.com/aparrish/bots+bots+bots.pdf)
+
 ## Bot resources / tutorials
 * [Allison Parrish spreadsheet bot tutorial](http://air.decontextualize.com/twitterbot/)
 * [Allison Parrish bot workshop notes](https://gist.github.com/aparrish/3ee64d07f0a00b08618a)
