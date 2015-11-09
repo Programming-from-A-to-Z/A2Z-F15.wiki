@@ -19,4 +19,4 @@ These categories are loose approximations to mostly just break up the list.  Add
 ## "Political" Bots
 * [@censusamericans](https://twitter.com/censusamericans)
 * [@dronestream](https://twitter.com/dronestream)
-## some category bots
+
