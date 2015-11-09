@@ -24,7 +24,7 @@ Use markov chains to generate text.  It's not required to write any new code for
 * Marc --
 * Nikolaj --
 * Oryan -- [Markov ASCII art mixer](http://oryano.github.io/Markov_ASCII/)
-* Rebecca --
+* Rebecca -- [Bad Password Generator](http://rlieberman.github.io/programming-a-to-z-markov/)
 * Ross --
 * Sehwan -- [dot.sky](http://sehwan-park.github.io/Programming-AtoZ/)
 * A.V. --
