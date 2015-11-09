@@ -26,7 +26,7 @@ Pick one for a homework exercise (just one, not all!)
 * Caroline  --
 * Craig  --
 * Daria  --
-* Francisco  --
+* Francisco  -- [CFG fed with Ecomodernist Manifesto] (https://github.com/fraco/A2Z-Class/tree/master/8class/ecomodernist_cfg)
 * Gabe --
 * Hub -- 
 * Jason --
