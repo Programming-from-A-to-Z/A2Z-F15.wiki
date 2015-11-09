@@ -33,5 +33,5 @@ Pick one for a homework exercise (just one, not all!)
 * Ross --
 * Sehwan -- [Build Your Best 11 of EPL(English Premiere League)](http://sehwan-park.github.io/Programming-AtoZ/)
 * A.V. --
-* Sweta --
+* Sweta -- [Closures Exercises](http://teletechnophiliac.github.io/ITPyear2/ProgAtoZ-ClosuresExercises) 
 * Tanya -- [privileged thought provoker](http://159.203.65.5:8888/)
