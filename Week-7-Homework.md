@@ -20,7 +20,7 @@ Use markov chains to generate text.  It's not required to write any new code for
 * Gabe --
 * Hub -- 
 * Jason --
-* Jia --
+* Jia -- [Motivational Markov Chain](http://ohjia.github.io/a2z/motivationalMarkov/)
 * Marc --
 * Nikolaj --
 * Oryan -- [Markov ASCII art mixer](http://oryano.github.io/Markov_ASCII/)
