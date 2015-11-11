@@ -10,7 +10,7 @@
 * [A wiki with links to bot resources](https://github.com/shiffman/A2Z-F15/wiki/Twitter-Bots)
 
 ### Make a Twitter Bot (Due Nov 16)
-1. Sign up for a twitter account for a bot and [generate API keys](https://apps.twitter.com/).
+1. Sign up for a twitter account for a bot and [generate API keys](https://apps.twitter.com/). [More info on how to do this](http://shiffman.github.io/A2Z-F15/week9/notes.html#the-twitter-api).
 2. Use one of the above examples verbatim and modify it slightly to create your own bot.  Run your bot from your laptop for an hour or two so that it posts to twitter.
 3. Link below to your bot account.
 4. If you don't want to deal with node, feel free to follow [Allison Parrish's spreadsheet bot tutorial](http://air.decontextualize.com/twitterbot/) instead.
