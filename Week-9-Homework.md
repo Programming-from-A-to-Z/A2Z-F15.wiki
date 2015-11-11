@@ -18,8 +18,8 @@
 ## Questions?
 * add your question here
 
-## Links to your bot!
-* Name -- [link name](link url), any comments or other links
+## Bot links!
+* Name -- [bot name](twitter account link), any comments or other links
 * Abhishek --
 * Caroline  --
 * Craig  --
