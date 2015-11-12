@@ -18,7 +18,7 @@
 * Name -- [link name](link url), any comments or other links
 * Abhishek --
 * Caroline  -- [Girl Boy Mad Lib](http://localhost:3030/)
-* Craig  --
+* Craig  -- [Jumble - Progress thus far] (http://craigson.github.io/AtoZhomework/week2/week_2.html)
 * Daria  --
 * Francisco  -- [ideation tool] (https://github.com/fraco/A2Z-Class/tree/master/ideationTool)
 * Gabe --
