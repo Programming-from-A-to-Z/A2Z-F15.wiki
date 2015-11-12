@@ -26,7 +26,7 @@
 * Name -- [link name](link url), any comments or other links
 * Abhishek --
 * Caroline  --
-* Craig  -- [Jumble: A working prototype](http://craigson.github.io/AtoZhomework/week3/week_3.html)
+* Craig  -- [Jumble: A working prototype using regex](http://craigson.github.io/AtoZhomework/week3/week_3.html)
 * Daria  --
 * Francisco  -- [ideation tool](https://github.com/fraco/A2Z-Class/tree/master/ideationTool)
 * Gabe -- [Regex Golf Is Hard](http://gabeweintraub.com/blog/regex-golf/)
