@@ -36,6 +36,6 @@
 * Rebecca --
 * Ross --
 * Sehwan -- 
-* A.V. --
+* A.V. -- [Learning Daya Bot](https://twitter.com/caseStudyBot)
 * Sweta -- 
 * Tanya --
