@@ -14,7 +14,7 @@ Use markov chains to generate text.  It's not required to write any new code for
 * Name -- [link name](link url), any comments or other links
 * Abhishek --
 * Caroline  --
-* Craig  --
+* Craig  -- [Jumble with Markov Chains](http://craigson.github.io/AtoZhomework/week7/week_7.html)
 * Daria  --
 * Francisco  --
 * Gabe --
