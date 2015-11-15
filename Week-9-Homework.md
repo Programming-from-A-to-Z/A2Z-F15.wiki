@@ -8,7 +8,7 @@
 * [Context Free Grammar Bot](https://github.com/shiffman/A2Z-F15/tree/gh-pages/week9/09_twitter_bot_cfg)
 * [Bot that replies to tweets](https://github.com/shiffman/A2Z-F15/blob/gh-pages/week9/10_twitter_replier_bot/bot.js)
 * [A wiki with links to bot resources](https://github.com/shiffman/A2Z-F15/wiki/Twitter-Bots)
-* Video tutorial on node/bots coming soon!
+* [Bot video tutorial](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6atTSxoRiVnSuOn6JHnq2yV)
 
 ### Make a Twitter Bot (Due Nov 16)
 1. Sign up for a twitter account for a bot and [generate API keys](https://apps.twitter.com/). [More info on how to do this](http://shiffman.github.io/A2Z-F15/week9/notes.html#the-twitter-api).
