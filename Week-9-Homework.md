@@ -33,7 +33,7 @@
 * Jia -- [1AmAP3rs0n] (https://twitter.com/1AmAP3rs0n)
 * Marc --
 * Nikolaj --
-* Oryan -- 
+* Oryan -- [The ambitious bot](https://twitter.com/robbotbotbot)
 * Rebecca --
 * Ross --
 * Sehwan -- 
