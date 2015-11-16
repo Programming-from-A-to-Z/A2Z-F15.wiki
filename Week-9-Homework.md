@@ -30,7 +30,7 @@
 * Hub -- [reallyevil] (https://twitter.com/reallyevil) 
 [Github] (https://github.com/hubuy/Twitter-Bot-Test-A2Z)
 * Jason --
-* Jia --
+* Jia -- [1AmAP3rs0n] (https://twitter.com/1AmAP3rs0n)
 * Marc --
 * Nikolaj --
 * Oryan -- 
