@@ -24,7 +24,7 @@
 * Abhishek --
 * Caroline  --[InsomniaLane] (https://twitter.com/InsomniaLane)
 * Craig  -- [8bitBot](https://twitter.com/craigITP)
-* Daria  -- [Sad Marvin] (https://twitter.com/hitchhikingrobo)
+* Daria  -- [Sad Marvin - yes, this also has to do with Hitchhiker's Guide] (https://twitter.com/hitchhikingrobo)
 * Francisco  -- 
 * Gabe --
 * Hub -- [reallyevil] (https://twitter.com/reallyevil) 
