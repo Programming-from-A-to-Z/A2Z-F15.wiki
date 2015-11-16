@@ -27,7 +27,7 @@
 * Daria  --
 * Francisco  -- 
 * Gabe --
-* Hub -- 
+* Hub -- [ReallyEvil] (https://twitter.com/reallyevil) (https://github.com/hubuy/Twitter-Bot-Test-A2Z)
 * Jason --
 * Jia --
 * Marc --
