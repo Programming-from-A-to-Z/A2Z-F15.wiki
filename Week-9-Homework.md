@@ -38,4 +38,4 @@
 * Sehwan -- 
 * A.V. -- [Learning Daya Bot](https://twitter.com/caseStudyBot)
 * Sweta -- 
-* Tanya --
+* Tanya -- [the privileged bot](https://twitter.com/privthought)
