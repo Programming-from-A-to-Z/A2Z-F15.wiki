@@ -37,5 +37,5 @@
 * Ross --
 * Sehwan -- 
 * A.V. -- [Learning Daya Bot](https://twitter.com/caseStudyBot)
-* Sweta -- 
+* Sweta -- [But No Black Widow Movie Bot] (https://twitter.com/blackwidowmovi)
 * Tanya -- [the privileged bot](https://twitter.com/privthought)
