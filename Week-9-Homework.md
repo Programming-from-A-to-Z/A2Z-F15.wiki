@@ -23,7 +23,7 @@
 * Name -- [bot name](twitter account link), any comments or other links
 * Abhishek --
 * Caroline  --
-* Craig  --
+* Craig  -- [8bitBot](https://twitter.com/craigITP)
 * Daria  --
 * Francisco  -- 
 * Gabe --
