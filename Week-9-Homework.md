@@ -26,7 +26,7 @@
 * Craig  -- [8bitBot](https://twitter.com/craigITP)
 * Daria  -- [Sad Marvin - yes, this also has to do with Hitchhiker's Guide] (https://twitter.com/hitchhikingrobo)
 * Francisco  -- 
-* Gabe --
+* Gabe -- [Starter bot, very boring still](https://twitter.com/BotsOnBots), [Github](https://github.com/gweintraub/TwitBot)
 * Hub -- [reallyevil] (https://twitter.com/reallyevil) 
 [Github] (https://github.com/hubuy/Twitter-Bot-Test-A2Z)
 * Jason --
