@@ -24,7 +24,7 @@
 * Abhishek --
 * Caroline  --[InsomniaLane] (https://twitter.com/InsomniaLane)
 * Craig  -- [8bitBot](https://twitter.com/craigITP)
-* Daria  --
+* Daria  -- [Sad Marvin] (https://twitter.com/hitchhikingrobo)
 * Francisco  -- 
 * Gabe --
 * Hub -- [reallyevil] (https://twitter.com/reallyevil) 
