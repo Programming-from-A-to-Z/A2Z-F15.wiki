@@ -9,6 +9,7 @@ Welcome to the Programming-from-A-to-Z-F15 wiki!
 * [Week 7: Markov](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-7-Homework)
 * [Week 8: CFG](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-8-Homework)
 * [Week 9: Bots](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-9-Homework)
+* [Final Project Proposals](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Final-Project-Proposals)
 
 ## Other pages
 
