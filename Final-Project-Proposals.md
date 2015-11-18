@@ -1,22 +1,20 @@
 ## Final Project Proposals
-Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of JavaScript or programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.  
-  1. Keeping things simple and small in scope is a plus.  A twitter bot, for example, provides some nice constraints for a keeping a project manageable.
-  2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process.  "Generalizing" the idea can come later (or maybe not at all.)
-  3. Final projects can be collaborations with anyone in any class. 
-  4. Final projects can be one part of a larger project integrated with a different class.
+Your final project is a four week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be over two weeks (Nov 23 and 30). Plan for about 3 minutes of presentation and 3 minutes of questions/feedback. Final project presentations will be Monday, Oct 14.
+
+The final project should be a creative project that builds off of or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, projects do not need to be screen-based and there is no requirement to use a particular aspect of JavaScript or programming.  
+
+Final projects can be collaborations with anyone in any class.  Final projects can be one part of a larger project integrated with a different class.  Just be transparent about what you are doing.
 
 ### What you need to do now:
-1. Create a blog post documenting your idea for a final project and be prepared to present the idea in class.  Your proposal should include something like following (these are loose guidelines, you can document your idea however you see fit.)
-  * Title
-  * One sentence answering: "What is it?"
-  * Written description of the idea.
-    * How did you become interested in this idea?
-    * What is the audience?
-  * Visual material (images, videos, hand-drawn sketches etc.) that demonstrate your idea. 
-  * Links to any projects or references that inspired you.
-  * Links to in progress sketches that demonstrates any part of the idea.
-  * Questions for the class (conceptual or technical)
-2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
+
+Link below to your final project proposal. It's up to you to best present your idea, but some things I would suggest are:
+
+* Title and short description
+* Why are you making this? How did you become interested in this?
+* Who is the audience?
+* Concept sketch (running code?). 
+
+Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
 
 ### Nov 23
 * Jia -- 
