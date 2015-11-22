@@ -22,7 +22,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Sweta -- [Final Project Pitch ](http://www.teletechnophiliac.com/blog/2015/11/final-project-pitchhtml)
 * Oryan -- 
 * Daria  -- 
-* Sehwan -- [Serif]
+* Sehwan -- Serif
 * Francisco  -- 
 * Hub -- 
 * Nikolaj --
