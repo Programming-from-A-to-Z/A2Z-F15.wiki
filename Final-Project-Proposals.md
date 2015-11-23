@@ -17,7 +17,7 @@ Link below to your final project proposal. It's up to you to best present your i
 Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
 
 ### Nov 23
-* Jia -- 
+* Jia -- [Dear d.] (http://itp.fromjia.com/?p=736)
 * Craig  -- 
 * Sweta -- [Final Project Pitch ](http://www.teletechnophiliac.com/blog/2015/11/final-project-pitchhtml)
 * Oryan -- 
