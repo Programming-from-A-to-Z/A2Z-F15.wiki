@@ -20,7 +20,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Jia -- [Dear d.] (http://itp.fromjia.com/?p=736)
 * Craig  -- [TheGlitchArtist] (http://craigson.github.io/AtoZhomework/final_proposal/index.html)
 * Sweta -- [Final Project Pitch ](http://www.teletechnophiliac.com/blog/2015/11/final-project-pitchhtml)
-* Oryan -- 
+* Oryan -- [TrashIt & Marcov noise](http://oryan1.com/finals-proposes-a2z/)
 * Daria  -- [Hitchhiking](http://dariarosedesigns.com/a2z-final-proposal-how-can-i-have-fun-with-hitchhikers-guide-to-the-galaxy/)
 * Sehwan -- Serif
 * Francisco  -- [no is net x extension] (http://www.fracoix.com/itp-year-2/2015/11/23/noisnetxextension)
