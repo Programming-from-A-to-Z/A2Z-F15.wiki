@@ -25,7 +25,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Sehwan -- Serif
 * Francisco  -- [no is net x extension] (http://www.fracoix.com/itp-year-2/2015/11/23/noisnetxextension)
 * Hub -- 
-* Caroline  --
+* Caroline  --[ITP #CountDown] (http://www.crispythought.com/a2z-final-project-proposal/)
 
 ### Nov 30
 * Nikolaj --
