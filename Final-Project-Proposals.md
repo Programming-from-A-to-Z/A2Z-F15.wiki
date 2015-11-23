@@ -25,10 +25,10 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Sehwan -- Serif
 * Francisco  -- 
 * Hub -- 
-* Nikolaj --
 * Caroline  --
 
 ### Nov 30
+* Nikolaj --
 * Abhishek --
 * Rebecca --
 * Tanya --
