@@ -18,7 +18,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 
 ### Nov 23
 * Jia -- [Dear d.] (http://itp.fromjia.com/?p=736)
-* Craig  -- 
+* Craig  -- [TheGlitchArtist] (http://craigson.github.io/AtoZhomework/final_proposal/index.html)
 * Sweta -- [Final Project Pitch ](http://www.teletechnophiliac.com/blog/2015/11/final-project-pitchhtml)
 * Oryan -- 
 * Daria  -- [Hitchhiking](http://dariarosedesigns.com/a2z-final-proposal-how-can-i-have-fun-with-hitchhikers-guide-to-the-galaxy/)
