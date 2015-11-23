@@ -21,7 +21,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Craig  -- 
 * Sweta -- [Final Project Pitch ](http://www.teletechnophiliac.com/blog/2015/11/final-project-pitchhtml)
 * Oryan -- 
-* Daria  -- [Hitchhiking] - (http://dariarosedesigns.com/a2z-final-proposal-how-can-i-have-fun-with-hitchhikers-guide-to-the-galaxy/)
+* Daria  -- [Hitchhiking](http://dariarosedesigns.com/a2z-final-proposal-how-can-i-have-fun-with-hitchhikers-guide-to-the-galaxy/)
 * Sehwan -- Serif
 * Francisco  -- 
 * Hub -- 
