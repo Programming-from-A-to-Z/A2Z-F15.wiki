@@ -31,7 +31,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Nikolaj --
 * Abhishek --
 * Rebecca --
-* Tanya --
+* Tanya -- [white union (working title) ](http://www.tanyacampbell.org/category/a2z)
 * Marc --
 * Jason --
 * Gabe -- 
