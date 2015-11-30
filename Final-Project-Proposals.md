@@ -34,7 +34,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Tanya -- [white union (working title) ](http://www.tanyacampbell.org/category/a2z)
 * Marc --
 * Jason --
-* Gabe -- 
+* Gabe -- [The Winds of WinterBot](http://gabeweintraub.com/blog/TWOW-proposal/)
 * Ross --
 * A.V. -- 
 
