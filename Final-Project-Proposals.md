@@ -30,7 +30,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 ### Nov 30
 * Nikolaj --
 * Abhishek --
-* Rebecca --
+* Rebecca -- [final project ideas x 3] (http://www.peachriot.com/programming-a-to-z-final-project-ideas/)
 * Tanya -- [white union (working title) ](http://www.tanyacampbell.org/category/a2z)
 * Marc --
 * Jason --
