@@ -12,7 +12,7 @@
 * If you are presenting outside of room 15, please indicate below.
 
 ## Final Project Documentation
-* Sweta --	
+* Sweta -- [How Smooth is Your Echo Chamber?](http://www.teletechnophiliac.com/blog/2015/12/howsmoothechochamberhtml)	
 * Gabe --	
 * Daria --	
 * Oryan --
