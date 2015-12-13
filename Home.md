@@ -10,6 +10,7 @@ Welcome to the Programming-from-A-to-Z-F15 wiki!
 * [Week 8: CFG](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-8-Homework)
 * [Week 9: Bots](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Week-9-Homework)
 * [Final Project Proposals](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Final-Project-Proposals)
+* [Final Project Documentation](https://github.com/shiffman/Programming-from-A-to-Z-F15/wiki/Final-Projects)
 
 ## Other pages
 
