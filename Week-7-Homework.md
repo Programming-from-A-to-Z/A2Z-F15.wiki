@@ -28,5 +28,5 @@ Use markov chains to generate text.  It's not required to write any new code for
 * Ross --
 * Sehwan -- [dot.sky](http://sehwan-park.github.io/Programming-AtoZ/)
 * A.V. --
-* Sweta -- [A Game of Pride and Prejudice] (www.teletechnophiliac.com/blog/2015/11/a-game-of-pride-and-prejudice-using-the-markov-chain-mixerhtml)
+* Sweta -- [A Game of Pride and Prejudice] (http://www.teletechnophiliac.com/blog/2015/11/a-game-of-pride-and-prejudice-using-the-markov-chain-mixerhtml)
 * Tanya -- [privilege mashup on reddit] (http://159.203.65.5:8087/)
