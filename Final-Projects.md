@@ -18,7 +18,7 @@
 * Oryan --
 * Rebecca --
 * Jason --
-* Sehwan -- Serif (link updating soon)
+* Sehwan -- serif (link updating soon)
 * Nikolaj --
 * Abhishek --
 * BREAK
