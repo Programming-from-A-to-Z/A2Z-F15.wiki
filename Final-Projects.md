@@ -23,7 +23,7 @@
 * Abhishek --
 * BREAK
 * Jia --
-* Tanya --	
+* Tanya -- [If Statement Bot] {http://www.tanyacampbell.org/category/a2z}	
 * Hub --	
 * Craig --	
 * Francisco --
