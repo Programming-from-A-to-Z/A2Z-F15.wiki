@@ -15,7 +15,7 @@
 * Sweta -- [How Smooth is Your Echo Chamber?](http://www.teletechnophiliac.com/blog/2015/12/howsmoothechochamberhtml)	
 * Gabe --	
 * Daria --	
-* Oryan --
+* Oryan -- [TrashIt](https://github.com/Oryano/trashIt)
 * Rebecca --
 * Jason -- [Poem Pass](http://jbdunne.github.io/poemPass/)
 * Sehwan -- serif (link updating soon)
