@@ -29,5 +29,5 @@
 * Francisco --
 * AV --	
 * Caroline --
-* Ross --	
+* Ross -- [novel camera](http://www.thehypertext.com/2015/12/01/novel-camera/)
 * Marc --
