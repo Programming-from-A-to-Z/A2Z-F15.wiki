@@ -19,13 +19,13 @@
 * Rebecca --
 * Jason -- [Poem Pass](http://jbdunne.github.io/poemPass/)
 * Sehwan -- serif (link updating soon)
-* Nikolaj --
+* Nikolaj -- [text and music](http://nikolajspetersen.github.io/textandmusic/)
 * Abhishek --
 * BREAK
 * Jia --
-* Tanya -- [@ifstatement] (http://www.tanyacampbell.org/category/a2z)
+* Tanya -- [@ifstatement](http://www.tanyacampbell.org/category/a2z)
 * Hub --	
-* Craig --	
+* Craig -- [@glitchbuchannon](https://twitter.com/glitchbuchannon)
 * Francisco --
 * AV --	
 * Caroline --
