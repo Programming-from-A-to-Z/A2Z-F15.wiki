@@ -13,7 +13,7 @@
 
 ## Final Project Documentation
 * Sweta -- [How Smooth is Your Echo Chamber?](http://www.teletechnophiliac.com/blog/2015/12/howsmoothechochamberhtml)	
-* Gabe --	
+* Gabe -- [winds of winter bot](https://twitter.com/TWOWbot)	
 * Daria --	
 * Oryan -- [TrashIt](https://github.com/Oryano/trashIt)
 * Rebecca --
