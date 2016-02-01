@@ -23,7 +23,7 @@ Use markov chains to generate text.  It's not required to write any new code for
 * Jia -- [Motivational Markov Chain](http://ohjia.github.io/a2z/motivationalMarkov/)
 * Marc --
 * Nikolaj --
-* Oryan -- [Markov ASCII art mixer](http://oryano.github.io/Markov_ASCII/),[post ASCII mixer](http://oryan1.com/wp-admin/post.php?post=1485&action=edit)
+* Oryan -- [Markov ASCII art mixer](http://oryano.github.io/Markov_ASCII/) ;  [post ASCII mixer](http://oryan1.com/ngrams-and-markov-chains/)
 * Rebecca -- [Bad Password Generator](http://rlieberman.github.io/programming-a-to-z-markov/)
 * Ross --
 * Sehwan -- [dot.sky](http://sehwan-park.github.io/Programming-AtoZ/)
